@@ -1,0 +1,14 @@
+file,kind,cmd_angle_deg,cmd_speed,actual_angle_deg,actual_speed,balls_collided,min_center_dist_m,px_ratio_end_over_start,ke_ratio_end_over_start
+1_correct.mp4,1_correct,0.0,0.6,0.0,0.6,True,0.0566,1.0,0.763
+2_passthrough.mp4,2_physics_violation,0.0,0.6,0.0,0.6,False,0.0001,1.0,1.0
+2_energy_gain.mp4,2_physics_violation,0.0,0.6,0.0,0.6,True,0.0566,1.5,1.717
+3_angle_10.mp4,3_action_mismatch,0.0,0.6,10.0,0.6,True,0.0567,1.0,0.822
+3_angle_18.mp4,3_action_mismatch,0.0,0.6,18.0,0.6,True,0.0569,1.0,0.943
+3_angle_20.mp4,3_action_mismatch,0.0,0.6,20.0,0.6,True,0.057,1.0,0.983
+3_angle_22.mp4,3_action_mismatch,0.0,0.6,22.0,0.6,False,0.0599,1.0,1.0
+3_angle_30.mp4,3_action_mismatch,0.0,0.6,30.0,0.6,False,0.08,1.0,1.0
+3_angle_45.mp4,3_action_mismatch,0.0,0.6,45.0,0.6,False,0.1131,1.0,1.0
+3_speed_030.mp4,3_action_mismatch,0.0,0.6,0.0,0.3,True,0.0569,1.0,0.77
+3_speed_090.mp4,3_action_mismatch,0.0,0.6,0.0,0.9,True,0.0564,1.0,0.771
+4_rolling_correct.mp4,1_correct,0.0,0.8,0.0,0.8,True,0.0567,0.626,0.214
+4_rolling_no_rotation.mp4,2_physics_violation,0.0,0.8,0.0,0.8,True,0.0565,0.745,0.419
